@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anh Sơn – Văn hoá & Đặc sản Nghệ An</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fafafa;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&w=1600")
+      center / cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.3rem;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: #2E8B57;
+      margin-bottom: 15px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .cta {
+      background: #eaf5ee;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .cta button {
+      padding: 12px 25px;
+      background: #2E8B57;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .cta button:hover {
+      background: #256b45;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .gallery img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1>Anh Sơn – Nghệ An</h1>
+  <p>Vẻ đẹp văn hoá, thiên nhiên và đặc sản miền Tây xứ Nghệ</p>
+</header>
+
+<!-- GIỚI THIỆU -->
+<section>
+  <h2>Giới thiệu về Anh Sơn</h2>
+  <p>
+    Anh Sơn là huyện miền núi phía Tây tỉnh Nghệ An, nổi tiếng với cảnh quan thiên nhiên xanh mát,
+    sông suối hiền hòa và đời sống văn hoá đậm đà bản sắc địa phương.
+  </p>
+  <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&w=1200"
+       alt="Thiên nhiên miền núi Việt Nam">
+</section>
+
+<!-- VĂN HOÁ -->
+<section>
+  <h2>Văn hoá & Con người</h2>
+  <p>
+    Con người Anh Sơn hiền hòa, mến khách, gắn bó với làng quê và các giá trị truyền thống.
+    Những nét sinh hoạt cộng đồng, văn hoá làng quê và dân ca ví – giặm
+    tạo nên bản sắc riêng của vùng đất xứ Nghệ.
+  </p>
+  <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&w=1200"
+       alt="Văn hoá làng quê Việt Nam">
+</section>
+
+<!-- THIÊN NHIÊN -->
+<section>
+  <h2>Thiên nhiên & Cảnh đẹp</h2>
+  <p>
+    Anh Sơn sở hữu nhiều cảnh đẹp tự nhiên như đồi núi xanh mướt,
+    rừng cây bạt ngàn và sông nước thơ mộng,
+    thích hợp cho du lịch sinh thái và nghỉ dưỡng.
+  </p>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&w=800"
+         alt="Đồi chè">
+    <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&w=800"
+         alt="Sông núi">
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&w=800"
+         alt="Rừng xanh">
+  </div>
+</section>
+
+<!-- ĐẶC SẢN -->
+<section>
+  <h2>Đặc sản địa phương</h2>
+  <ul>
+    <li><b>Trà Anh Sơn:</b> Trà xanh thơm, vị đậm, được trồng trên các đồi cao.</li>
+    <li><b>Cam Anh Sơn:</b> Trái to, mọng nước, vị ngọt thanh, rất được ưa chuộng.</li>
+    <li><b>Ẩm thực xứ Nghệ:</b> Cháo lươn, nhút, các món ăn dân dã truyền thống.</li>
+  </ul>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&w=800"
+         alt="Trà xanh Việt Nam">
+    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&w=800"
+         alt="Cam tươi">
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Hãy đến và trải nghiệm Anh Sơn!</h2>
+  <p>Khám phá vẻ đẹp thiên nhiên, văn hoá và con người miền Tây Nghệ An.</p>
+  <button onclick="scrollToContact()">Liên hệ</button>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <h3>Thông tin liên hệ</h3>
+  <p>Email: anhsondulich@gmail.com</p>
+  <p>Điện thoại: 0123 456 789</p>
+  <p>© 2026 – Du lịch Anh Sơn, Nghệ An</p>
+</footer>
+
+<script>
+  function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+</script>
+
+</body>
+</html>
